@@ -50,6 +50,7 @@ In the main menu, players can select a game by speaking the corresponding German
 - Similar to the mobile game, but instead of swiping a screen, players slice fruits by moving their arms in the air.
 - Players have three lives and must avoid missing fruit or hitting bombs.
 - When the game is over, it can be restarted by pressing the middle button.
+- Unfortunately, we were not able to perfect this game and there are still some bugs, so that you are not able to accurately slice the fruits.
 
 #### **Can Knockdown**
 

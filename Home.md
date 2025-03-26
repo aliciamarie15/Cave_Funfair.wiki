@@ -56,4 +56,4 @@ In the main menu, players can select a game by speaking the corresponding German
 - Players move an emitter to select in which direction to throw the ball.
 - Once satisfied with the position, they hold their hand still to release the ball.
 
-This project successfully integrates voice and movement recognition to create an interactive, nostalgic gaming experience
+This project successfully integrates voice and movement recognition to create an interactive, nostalgic gaming experience.

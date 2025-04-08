@@ -31,6 +31,6 @@ Once built, we uploaded the `.exe` file to our Git repository and then ran it in
 
 For the development of the Fruit Ninja mini-game, the following publicly available tutorial was particularly helpful:
 
-[Fruit Ninja in Unity entwickeln - YouTube video](https://www.youtube.com/watch?v=t-1n-oEbgEY).
+[Fruit Ninja in Unity entwickeln - YouTube video](https://www.youtube.com/watch?v=t-1n-oEbgEY)
 
 This tutorial provided a solid foundation, and the concepts were adapted to meet the specific needs of integrating Kinect-based motion tracking within the CAVE environment.

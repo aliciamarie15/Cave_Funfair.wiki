@@ -22,5 +22,5 @@ Before testing our project, we first needed to build it using a **Windows laptop
 
 Once built, we uploaded the `.exe` file to our Git repository and then ran it in the Cave environment.  
 
-### **Important Notes for Kinect Usage:**
+### **Important Notes for Kinect Usage**
 - Only **one person** should be inside the Cave while testing, as the Kinect struggles with detecting multiple users, which can lead to unreliable tracking.

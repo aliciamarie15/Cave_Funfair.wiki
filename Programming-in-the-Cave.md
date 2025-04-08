@@ -24,3 +24,14 @@ Once built, we uploaded the `.exe` file to our Git repository and then ran it in
 
 ### **Important Notes for Kinect Usage**
 - Only **one person** should be inside the Cave while testing, as the Kinect struggles with detecting multiple users, which can lead to unreliable tracking.
+
+---
+
+## Inspiration and Resources
+
+For the development of the Fruit Ninja mini-game, the following publicly available tutorial was particularly helpful:
+
+Prezip. (2022, July 16). Fruit Ninja in Unity entwickeln [YouTube video].
+https://www.youtube.com/watch?v=t-1n-oEbgEY
+
+This tutorial provided a solid foundation, and the concepts were adapted to meet the specific needs of integrating Kinect-based motion tracking within the CAVE environment.
